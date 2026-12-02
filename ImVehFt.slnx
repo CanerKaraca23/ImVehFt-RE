@@ -1,0 +1,13 @@
+<Solution Description="ImVehFt 2.1.1 Reversed - Visual Studio 2026 Solution" Version="1.4">
+  <Configurations>
+    <BuildType Name="Debug" />
+    <BuildType Name="Release" />
+    <Platform Name="Win32" />
+  </Configurations>
+  <Project Path="ImVehFt.vcxproj" Id="A7E4B210-3C9D-4F8A-9B12-7E5D01F20211">
+    <BuildType Solution="Debug|Win32" Project="Debug" />
+    <BuildType Solution="Release|Win32" Project="Release" />
+    <Platform Solution="Debug|Win32" Project="Win32" />
+    <Platform Solution="Release|Win32" Project="Win32" />
+  </Project>
+</Solution>

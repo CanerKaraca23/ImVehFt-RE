@@ -1,0 +1,32 @@
+# Build artifacts
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.pdb
+*.iobj
+*.ipdb
+*.tlog
+*.log
+*.asi
+*.dll
+*.lib
+*.exp
+*.obj
+*.pch
+
+# Local reverse-engineering & reference files
+binary/
+refs/
+assets/
+tools/
+docs/
+progress.json
+*.i64
+*.idb
+*.id0
+*.id1
+*.id2
+*.nam
+*.til
